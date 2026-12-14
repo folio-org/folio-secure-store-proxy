@@ -52,7 +52,7 @@
     <maven-release-plugin.version>3.3.1</maven-release-plugin.version>
     <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
     <folio-java-checkstyle.version>1.2.0</folio-java-checkstyle.version>
-    <aws-crt.version>0.50.2</aws-crt.version>
+    <aws-crt.version>0.50.3</aws-crt.version>
 
     <sonar.exclusions>
       src/main/java/**/ssp/model/**,
